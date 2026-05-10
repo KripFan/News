@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная | Новости Беларуси</title>
+    <meta name="description" content="Самые актуальные и свежие новости Республики Беларусь. Экономика, политика, общество, IT.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">BEL<span>NEWS</span></a>
+            
+            <nav class="nav-links">
+                <a href="index.html" class="active">Главная</a>
+                <a href="politics.html">Политика</a>
+                <a href="economy.html">Экономика</a>
+                <a href="it.html">IT и Технологии</a>
+                <a href="sports.html">Спорт</a>
+                <a href="about.html">О нас</a>
+            </nav>
+
+            <div class="header-tools">
+                <button class="tool-btn" id="search-btn" title="Поиск">🔍</button>
+                <button class="tool-btn" id="theme-btn" title="Сменить тему">☀️</button>
+                <button class="tool-btn" id="bookmarks-btn" title="Сохраненное">🔖</button>
+                <button class="mobile-menu-btn">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <!-- Hero Section -->
+            <section class="hero fade-in">
+                <img src="https://picsum.photos/1200/600?random=1" alt="Минск" class="hero-img">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <span class="category-tag">Главное за день</span>
+                    <h1 class="hero-title">Новые технологические парки открываются в регионах Беларуси</h1>
+                    <p class="hero-excerpt">Инновационные хабы помогут привлечь инвестиции и удержать молодые таланты в областных центрах.</p>
+                    <div class="meta-info">
+                        <span>Сегодня, 14:30</span>
+                        <span>Время чтения: 5 мин</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Latest News Section -->
+            <section class="latest-news">
+                <div class="section-header animate-on-scroll">
+                    <h2 class="section-title">Последние новости</h2>
+                    <a href="news.html" class="view-all">Все новости →</a>
+                </div>
+
+                <div class="news-grid">
+                    <!-- News Card 1 -->
+                    <article class="news-card animate-on-scroll delay-1">
+                        <div class="card-img-wrapper">
+                            <span class="card-tag">Экономика</span>
+                            <img src="https://picsum.photos/400/300?random=2" alt="Экономика" class="card-img">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title"><a href="article.html">Экспорт белорусской продукции вырос на 15% в первом квартале</a></h3>
+                            <p class="card-excerpt">Основные направления поставок сместились в сторону стран Азии и Ближнего Востока, сообщают аналитики.</p>
+                            <div class="card-meta">
+                                <span>3 часа назад</span>
+                                <span>Аналитика</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- News Card 2 -->
+                    <article class="news-card animate-on-scroll delay-2">
+                        <div class="card-img-wrapper">
+                            <span class="card-tag">Общество</span>
+                            <img src="https://picsum.photos/400/300?random=3" alt="Общество" class="card-img">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title"><a href="article.html">Реконструкция исторического центра Гродно: что изменится к лету</a></h3>
+                            <p class="card-excerpt">Масштабные работы по восстановлению старого замка и прилегающих улиц идут с опережением графика.</p>
+                            <div class="card-meta">
+                                <span>5 часов назад</span>
+                                <span>Культура</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- News Card 3 -->
+                    <article class="news-card animate-on-scroll delay-3">
+                        <div class="card-img-wrapper">
+                            <span class="card-tag">IT Сфера</span>
+                            <img src="https://picsum.photos/400/300?random=4" alt="IT" class="card-img">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title"><a href="article.html">Белорусский стартап привлек $2 млн на развитие ИИ-медицины</a></h3>
+                            <p class="card-excerpt">Команда из ПВТ разработала алгоритм ранней диагностики заболеваний с точностью 98%.</p>
+                            <div class="card-meta">
+                                <span>Вчера, 18:45</span>
+                                <span>Технологии</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- News Card 4 -->
+                    <article class="news-card animate-on-scroll delay-1">
+                        <div class="card-img-wrapper">
+                            <span class="card-tag">Спорт</span>
+                            <img src="https://picsum.photos/400/300?random=5" alt="Спорт" class="card-img">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title"><a href="article.html">Минское «Динамо» одержало волевую победу в домашнем матче</a></h3>
+                            <p class="card-excerpt">Решающая шайба была заброшена за 2 минуты до конца третьего периода при полных трибунах.</p>
+                            <div class="card-meta">
+                                <span>Вчера, 21:30</span>
+                                <span>Хоккей</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- News Card 5 -->
+                    <article class="news-card animate-on-scroll delay-2">
+                        <div class="card-img-wrapper">
+                            <span class="card-tag">Политика</span>
+                            <img src="https://picsum.photos/400/300?random=6" alt="Политика" class="card-img">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title"><a href="article.html">Состоялся визит правительственной делегации в страны Африки</a></h3>
+                            <p class="card-excerpt">Подписан ряд важных соглашений о поставках сельскохозяйственной техники и удобрений.</p>
+                            <div class="card-meta">
+                                <span>Вчера, 15:00</span>
+                                <span>Международные отношения</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- News Card 6 -->
+                    <article class="news-card animate-on-scroll delay-3">
+                        <div class="card-img-wrapper">
+                            <span class="card-tag">Экология</span>
+                            <img src="https://picsum.photos/400/300?random=7" alt="Экология" class="card-img">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title"><a href="article.html">В Беловежской пуще началась перепись зубров</a></h3>
+                            <p class="card-excerpt">Экологи отмечают устойчивый рост популяции самого крупного наземного млекопитающего Европы.</p>
+                            <div class="card-meta">
+                                <span>2 дня назад</span>
+                                <span>Природа</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- News Card 7 -->
+                    <article class="news-card animate-on-scroll delay-1">
+                        <div class="card-img-wrapper">
+                            <span class="card-tag">Образование</span>
+                            <img src="https://picsum.photos/400/300?random=8" alt="Образование" class="card-img">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title"><a href="article.html">ВУЗы страны открыли новые специальности в сфере робототехники</a></h3>
+                            <p class="card-excerpt">Первый набор студентов начнется уже в этом учебном году при поддержке ведущих IT-компаний.</p>
+                            <div class="card-meta">
+                                <span>3 дня назад</span>
+                                <span>Образование</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- News Card 8 -->
+                    <article class="news-card animate-on-scroll delay-2">
+                        <div class="card-img-wrapper">
+                            <span class="card-tag">Культура</span>
+                            <img src="https://picsum.photos/400/300?random=9" alt="Культура" class="card-img">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title"><a href="article.html">Международный театральный фестиваль открылся в Витебске</a></h3>
+                            <p class="card-excerpt">В программе представлены спектакли коллективов из 15 стран мира.</p>
+                            <div class="card-meta">
+                                <span>3 дня назад</span>
+                                <span>Искусство</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- News Card 9 -->
+                    <article class="news-card animate-on-scroll delay-3">
+                        <div class="card-img-wrapper">
+                            <span class="card-tag">Медицина</span>
+                            <img src="https://picsum.photos/400/300?random=10" alt="Медицина" class="card-img">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title"><a href="article.html">Новый онкологический центр начал работу в Минской области</a></h3>
+                            <p class="card-excerpt">Учреждение оснащено самым современным оборудованием для диагностики и лечения.</p>
+                            <div class="card-meta">
+                                <span>4 дня назад</span>
+                                <span>Здоровье</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- News Card 10 -->
+                    <article class="news-card animate-on-scroll delay-1">
+                        <div class="card-img-wrapper">
+                            <span class="card-tag">Транспорт</span>
+                            <img src="https://picsum.photos/400/300?random=11" alt="Транспорт" class="card-img">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title"><a href="article.html">Запуск скоростных электропоездов между областными центрами</a></h3>
+                            <p class="card-excerpt">Время в пути сократится почти вдвое благодаря модернизации железнодорожных путей.</p>
+                            <div class="card-meta">
+                                <span>4 дня назад</span>
+                                <span>Инфраструктура</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- News Card 11 -->
+                    <article class="news-card animate-on-scroll delay-2">
+                        <div class="card-img-wrapper">
+                            <span class="card-tag">Туризм</span>
+                            <img src="https://picsum.photos/400/300?random=12" alt="Туризм" class="card-img">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title"><a href="article.html">Развитие агротуризма: новые маршруты по заповедным местам</a></h3>
+                            <p class="card-excerpt">Внутренний туризм показывает рекордные показатели роста в этом сезоне.</p>
+                            <div class="card-meta">
+                                <span>5 дней назад</span>
+                                <span>Отдых</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- News Card 12 -->
+                    <article class="news-card animate-on-scroll delay-3">
+                        <div class="card-img-wrapper">
+                            <span class="card-tag">Наука</span>
+                            <img src="https://picsum.photos/400/300?random=13" alt="Наука" class="card-img">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title"><a href="article.html">Белорусские ученые разработали новый сорт засухоустойчивой пшеницы</a></h3>
+                            <p class="card-excerpt">Инновация поможет обеспечить продовольственную безопасность в условиях изменения климата.</p>
+                            <div class="card-meta">
+                                <span>5 дней назад</span>
+                                <span>Сельское хозяйство</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <a href="index.html" class="logo" style="margin-bottom: 1rem;">BEL<span>NEWS</span></a>
+                <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.6;">Самый современный информационный портал Республики Беларусь. Мы публикуем только проверенные факты и объективную аналитику.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Разделы</h3>
+                <div class="footer-links">
+                    <a href="politics.html">Политика</a>
+                    <a href="economy.html">Экономика</a>
+                    <a href="it.html">Технологии</a>
+                    <a href="sports.html">Спорт</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Связь с нами</h3>
+                <div class="footer-links">
+                    <a href="mailto:info@belnews.by">info@belnews.by</a>
+                    <a href="tel:+375291234567">+375 (29) 123-45-67</a>
+                    <a href="#">Telegram: @belnews_official</a>
+                    <a href="https://www.youtube.com/user/Russia24TV" target="_blank">YouTube-канал «Вести»</a>
+                    <a href="https://belta.by/" target="_blank">Сайт реальных новостей Беларуси</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 BELNEWS. Все права защищены.</p>
+            <p>Дизайн разработан специально для Вас.</p>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <!-- Search Modal -->
+    <div class="modal" id="search-modal">
+        <div class="modal-content">
+            <span class="close-btn" id="close-search">&times;</span>
+            <h2>Поиск по сайту</h2>
+            <input type="text" id="search-input" placeholder="Введите запрос..." class="modal-input">
+            <button class="modal-btn">Найти</button>
+            <div id="search-results" class="modal-results"></div>
+        </div>
+    </div>
+
+    <!-- Bookmarks Modal -->
+    <div class="modal" id="bookmarks-modal">
+        <div class="modal-content">
+            <span class="close-btn" id="close-bookmarks">&times;</span>
+            <h2>Сохраненные статьи</h2>
+            <div id="bookmarks-list" class="modal-results">
+                <p>У вас пока нет сохраненных статей.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Newsletter Modal -->
+    <div class="modal" id="newsletter-modal">
+        <div class="modal-content">
+            <span class="close-btn" id="close-newsletter">&times;</span>
+            <h2>Подписка на рассылку</h2>
+            <p>Получайте главные новости дня прямо на почту.</p>
+            <input type="email" id="newsletter-email" placeholder="Ваш Email" class="modal-input">
+            <button class="modal-btn" id="subscribe-btn">Подписаться</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
